@@ -1,0 +1,122 @@
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.17 0.012 330);
+  --foreground: oklch(0.94 0.009 330);
+  --card: oklch(0.225 0.014 330);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.225 0.014 330);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.76 0.145 12);
+  --primary-foreground: oklch(0.16 0.012 330);
+  --secondary: oklch(0.36 0.055 8);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.255 0.016 330);
+  --muted-foreground: oklch(0.76 0.012 325);
+  --accent: oklch(0.305 0.035 8);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.72 0.18 25);
+  --destructive-foreground: oklch(0.16 0.012 330);
+  --border: oklch(1 0 0 / 13%);
+  --input: oklch(1 0 0 / 17%);
+  --ring: var(--primary);
+  --photo-background: oklch(0.27 0.025 330);
+  --shadow-card: 0 8px 24px oklch(0 0 0 / 28%);
+}
+
+html,
+body {
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.dark .portfolio-eyebrow,
+.dark .portfolio-eyebrow::before {
+  color: var(--primary);
+}
+
+.dark .portfolio-eyebrow::before {
+  background-color: var(--primary);
+}
+
+.dark .site-footer {
+  background: oklch(0.12 0.01 330);
+  color: var(--foreground);
+}
+
+.dark .site-footer .brand-word {
+  color: var(--primary);
+}
+
+.preferences-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+}
+
+.language-switcher button,
+.theme-mode-toggle {
+  display: inline-flex;
+  min-width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.language-switcher button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.theme-mode-toggle {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+.theme-mode-toggle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.language-switcher button:hover,
+.theme-mode-toggle:hover {
+  background-color: var(--accent);
+}
+
+.language-switcher button[aria-pressed="true"]:hover {
+  background-color: var(--primary);
+}
+
+.language-switcher button:focus-visible,
+.theme-mode-toggle:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.mobile-preferences {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
